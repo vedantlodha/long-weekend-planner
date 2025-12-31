@@ -1,0 +1,709 @@
+[
+  {
+    "id": "lw-2026-01-23-2026-01-26",
+    "startDate": "2026-01-23",
+    "endDate": "2026-01-26",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "republic-day",
+        "name": "Republic Day",
+        "date": "2026-01-26",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-01-23",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "winter",
+    "destinations": [
+      {
+        "name": "Goa",
+        "state": "Goa",
+        "description": "Perfect beach destination with pleasant winter weather. Enjoy water sports, beach parties, and Portuguese heritage sites during the peak tourist season.",
+        "highlights": ["Beach hopping", "Water sports", "Nightlife", "Fort Aguada"],
+        "idealFor": ["couples", "friends", "families"],
+        "budget": "moderate",
+        "travelTime": "2 hours from Mumbai/Bangalore"
+      },
+      {
+        "name": "Jaipur",
+        "state": "Rajasthan",
+        "description": "The Pink City offers royal palaces, magnificent forts, and vibrant markets. Perfect winter weather for exploring historical monuments and cultural heritage.",
+        "highlights": ["Amber Fort", "City Palace", "Hawa Mahal", "Traditional shopping"],
+        "idealFor": ["families", "history enthusiasts", "photographers"],
+        "budget": "budget",
+        "travelTime": "4-5 hours from Delhi"
+      },
+      {
+        "name": "Andaman Islands",
+        "state": "Andaman and Nicobar",
+        "description": "Tropical paradise with pristine beaches, crystal clear waters, and amazing marine life. Ideal for a luxurious island getaway with water activities.",
+        "highlights": ["Radhanagar Beach", "Scuba diving", "Cellular Jail", "Island hopping"],
+        "idealFor": ["couples", "adventure seekers", "honeymooners"],
+        "budget": "luxury",
+        "travelTime": "3-4 hours from Kolkata/Chennai"
+      },
+      {
+        "name": "Rann of Kutch",
+        "state": "Gujarat",
+        "description": "Experience the white salt desert during the Rann Utsav festival. Cultural performances, handicraft shopping, and stunning full moon nights on the white desert.",
+        "highlights": ["White Rann", "Cultural festival", "Handicrafts", "Sunset views"],
+        "idealFor": ["families", "photographers", "culture lovers"],
+        "budget": "moderate",
+        "travelTime": "5-6 hours from Ahmedabad"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-02-26-2026-03-01",
+    "startDate": "2026-02-26",
+    "endDate": "2026-03-01",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "maha-shivaratri",
+        "name": "Maha Shivaratri",
+        "date": "2026-02-26",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-02-27",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "spring",
+    "destinations": [
+      {
+        "name": "Varanasi",
+        "state": "Uttar Pradesh",
+        "description": "The spiritual capital of India is especially vibrant during Maha Shivaratri. Witness grand celebrations at Kashi Vishwanath Temple and experience the sacred Ganga Aarti.",
+        "highlights": ["Kashi Vishwanath Temple", "Ganga Aarti", "Boat rides", "Spiritual ceremonies"],
+        "idealFor": ["spiritual seekers", "culture enthusiasts", "solo travelers"],
+        "budget": "budget",
+        "travelTime": "1.5 hours from Delhi by flight"
+      },
+      {
+        "name": "Rishikesh",
+        "state": "Uttarakhand",
+        "description": "Yoga capital of the world with beautiful temples along the Ganges. Perfect for spiritual retreat, adventure sports, and attending Shivaratri celebrations.",
+        "highlights": ["Triveni Ghat", "River rafting", "Beatles Ashram", "Yoga sessions"],
+        "idealFor": ["adventure seekers", "wellness enthusiasts", "families"],
+        "budget": "budget",
+        "travelTime": "5-6 hours from Delhi"
+      },
+      {
+        "name": "Haridwar",
+        "state": "Uttarakhand",
+        "description": "One of the seven holiest places in Hinduism. Experience magnificent Shivaratri celebrations and the evening Ganga Aarti at Har Ki Pauri.",
+        "highlights": ["Har Ki Pauri", "Mansa Devi Temple", "Ganga Aarti", "Temple visits"],
+        "idealFor": ["families", "spiritual travelers", "seniors"],
+        "budget": "budget",
+        "travelTime": "5 hours from Delhi"
+      },
+      {
+        "name": "Udaipur",
+        "state": "Rajasthan",
+        "description": "The City of Lakes offers romantic palace stays, boat rides, and stunning architecture. Pleasant spring weather perfect for sightseeing and heritage walks.",
+        "highlights": ["Lake Pichola", "City Palace", "Boat rides", "Rooftop dining"],
+        "idealFor": ["couples", "honeymooners", "photographers"],
+        "budget": "moderate",
+        "travelTime": "1.5 hours from Delhi/Mumbai by flight"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-03-28-2026-03-31",
+    "startDate": "2026-03-28",
+    "endDate": "2026-03-31",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "eid-ul-fitr",
+        "name": "Eid ul-Fitr",
+        "date": "2026-03-31",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-03-30",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "spring",
+    "destinations": [
+      {
+        "name": "Kashmir",
+        "state": "Jammu & Kashmir",
+        "description": "Spring blooms with tulip gardens in full display. Experience the famous Tulip Festival in Srinagar with snow-capped mountains as backdrop.",
+        "highlights": ["Tulip Garden", "Dal Lake", "Mughal Gardens", "Shikara rides"],
+        "idealFor": ["couples", "families", "photographers"],
+        "budget": "moderate",
+        "travelTime": "2 hours from Delhi"
+      },
+      {
+        "name": "Hyderabad",
+        "state": "Telangana",
+        "description": "Experience rich Nizami culture and cuisine during Eid celebrations. Famous for biryani, pearls, and historical monuments with vibrant festive atmosphere.",
+        "highlights": ["Charminar", "Golconda Fort", "Biryani trails", "Laad Bazaar"],
+        "idealFor": ["food lovers", "families", "history buffs"],
+        "budget": "budget",
+        "travelTime": "2 hours from major cities"
+      },
+      {
+        "name": "Munnar",
+        "state": "Kerala",
+        "description": "Lush tea plantations in pleasant spring weather. Perfect hill station getaway with scenic landscapes, waterfalls, and cool mountain air.",
+        "highlights": ["Tea estates", "Eravikulam Park", "Mattupetty Dam", "Trekking"],
+        "idealFor": ["couples", "nature lovers", "families"],
+        "budget": "moderate",
+        "travelTime": "4 hours from Kochi"
+      },
+      {
+        "name": "Lucknow",
+        "state": "Uttar Pradesh",
+        "description": "The city of Nawabs comes alive during Eid with grand celebrations. Indulge in authentic Awadhi cuisine, visit historical monuments, and shop for chikankari.",
+        "highlights": ["Bara Imambara", "Tunday Kababi", "Chowk Market", "Rumi Darwaza"],
+        "idealFor": ["food enthusiasts", "culture lovers", "families"],
+        "budget": "budget",
+        "travelTime": "1 hour from Delhi by flight"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-04-03-2026-04-06",
+    "startDate": "2026-04-03",
+    "endDate": "2026-04-06",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "good-friday",
+        "name": "Good Friday",
+        "date": "2026-04-03",
+        "type": "national"
+      },
+      {
+        "id": "mahavir-jayanti",
+        "name": "Mahavir Jayanti",
+        "date": "2026-04-06",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 0,
+    "leaveStrategy": [],
+    "efficiency": 4,
+    "season": "spring",
+    "destinations": [
+      {
+        "name": "Goa",
+        "state": "Goa",
+        "description": "Easter celebrations with beautiful church services and processions. Experience Portuguese-Catholic culture, spring festivals, and beach relaxation.",
+        "highlights": ["Church visits", "Easter mass", "Beach activities", "Flea markets"],
+        "idealFor": ["families", "couples", "culture enthusiasts"],
+        "budget": "moderate",
+        "travelTime": "1-2 hours from Mumbai/Bangalore"
+      },
+      {
+        "name": "Shravanabelagola",
+        "state": "Karnataka",
+        "description": "Important Jain pilgrimage site with the magnificent Gommateshwara statue. Perfect for Mahavir Jayanti celebrations and spiritual exploration.",
+        "highlights": ["Gommateshwara statue", "Jain temples", "Hill climbing", "Peaceful retreat"],
+        "idealFor": ["spiritual travelers", "history buffs", "photographers"],
+        "budget": "budget",
+        "travelTime": "3-4 hours from Bangalore"
+      },
+      {
+        "name": "Kodaikanal",
+        "state": "Tamil Nadu",
+        "description": "Princess of Hill Stations with pleasant spring weather. Enjoy misty mountains, pristine lakes, and beautiful valleys perfect for a peaceful getaway.",
+        "highlights": ["Kodai Lake", "Coaker's Walk", "Bear Shola Falls", "Pine forests"],
+        "idealFor": ["couples", "families", "nature lovers"],
+        "budget": "moderate",
+        "travelTime": "3.5 hours from Madurai"
+      },
+      {
+        "name": "Pondicherry",
+        "state": "Puducherry",
+        "description": "French colonial charm with serene beaches and spiritual Auroville. Experience unique blend of Indian and European culture with Easter festivities.",
+        "highlights": ["French Quarter", "Auroville", "Promenade Beach", "Cafes"],
+        "idealFor": ["couples", "solo travelers", "photographers"],
+        "budget": "budget",
+        "travelTime": "3 hours from Chennai"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-05-01-2026-05-04",
+    "startDate": "2026-05-01",
+    "endDate": "2026-05-04",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "buddha-purnima",
+        "name": "Buddha Purnima",
+        "date": "2026-05-04",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-05-01",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "summer",
+    "destinations": [
+      {
+        "name": "Dharamshala & McLeod Ganj",
+        "state": "Himachal Pradesh",
+        "description": "Home of Dalai Lama with numerous Buddhist monasteries. Perfect for Buddha Purnima celebrations, meditation retreats, and mountain views.",
+        "highlights": ["Dalai Lama Temple", "Monasteries", "Triund trek", "Tibetan culture"],
+        "idealFor": ["spiritual seekers", "trekkers", "solo travelers"],
+        "budget": "budget",
+        "travelTime": "10-12 hours from Delhi"
+      },
+      {
+        "name": "Bodh Gaya",
+        "state": "Bihar",
+        "description": "The place where Buddha attained enlightenment. Grand Buddha Purnima celebrations at Mahabodhi Temple, a UNESCO World Heritage Site.",
+        "highlights": ["Mahabodhi Temple", "Bodhi Tree", "Monasteries", "Meditation sessions"],
+        "idealFor": ["spiritual travelers", "history enthusiasts", "culture seekers"],
+        "budget": "budget",
+        "travelTime": "2 hours from Patna/Gaya"
+      },
+      {
+        "name": "Manali",
+        "state": "Himachal Pradesh",
+        "description": "Escape the summer heat in this beautiful valley town. Adventure activities, scenic landscapes, and pleasant weather make it ideal for a hill station retreat.",
+        "highlights": ["Rohtang Pass", "Solang Valley", "Old Manali", "Adventure sports"],
+        "idealFor": ["adventure seekers", "couples", "families"],
+        "budget": "moderate",
+        "travelTime": "12-14 hours from Delhi"
+      },
+      {
+        "name": "Ladakh",
+        "state": "Ladakh",
+        "description": "Roads just open in May with breathtaking landscapes and Buddhist monasteries. Perfect timing to visit before peak tourist season with clear skies.",
+        "highlights": ["Pangong Lake", "Nubra Valley", "Monasteries", "Mountain passes"],
+        "idealFor": ["adventure enthusiasts", "bikers", "photographers"],
+        "budget": "luxury",
+        "travelTime": "1.5 hours from Delhi by flight"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-06-05-2026-06-08",
+    "startDate": "2026-06-05",
+    "endDate": "2026-06-08",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "eid-ul-adha",
+        "name": "Eid ul-Adha (Bakrid)",
+        "date": "2026-06-08",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-06-05",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "summer",
+    "destinations": [
+      {
+        "name": "Shimla",
+        "state": "Himachal Pradesh",
+        "description": "Colonial-era hill station perfect for escaping summer heat. Pleasant weather, mall road shopping, and beautiful mountain vistas.",
+        "highlights": ["Mall Road", "Christ Church", "Jakhu Temple", "Ridge viewpoint"],
+        "idealFor": ["families", "couples", "seniors"],
+        "budget": "moderate",
+        "travelTime": "7-8 hours from Delhi"
+      },
+      {
+        "name": "Coorg",
+        "state": "Karnataka",
+        "description": "Scotland of India with lush coffee plantations and misty hills. Perfect summer retreat with pleasant weather, waterfalls, and aromatic coffee estates.",
+        "highlights": ["Coffee plantations", "Abbey Falls", "Raja's Seat", "Dubare Elephant Camp"],
+        "idealFor": ["nature lovers", "couples", "families"],
+        "budget": "moderate",
+        "travelTime": "5-6 hours from Bangalore"
+      },
+      {
+        "name": "Ooty",
+        "state": "Tamil Nadu",
+        "description": "Queen of Hill Stations with cool climate and beautiful botanical gardens. Toy train rides, tea estates, and colonial charm make it a perfect summer escape.",
+        "highlights": ["Nilgiri toy train", "Botanical Gardens", "Ooty Lake", "Tea estates"],
+        "idealFor": ["families", "honeymooners", "nature enthusiasts"],
+        "budget": "budget",
+        "travelTime": "6 hours from Bangalore"
+      },
+      {
+        "name": "Nainital",
+        "state": "Uttarakhand",
+        "description": "Picturesque lake town in the Kumaon hills. Boating in Naini Lake, ropeway rides, and panoramic mountain views in pleasant summer weather.",
+        "highlights": ["Naini Lake", "Snow View Point", "Naina Devi Temple", "Mall Road"],
+        "idealFor": ["families", "couples", "photographers"],
+        "budget": "moderate",
+        "travelTime": "7-8 hours from Delhi"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-10-02-2026-10-05",
+    "startDate": "2026-10-02",
+    "endDate": "2026-10-05",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "gandhi-jayanti",
+        "name": "Gandhi Jayanti",
+        "date": "2026-10-02",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-10-05",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "autumn",
+    "destinations": [
+      {
+        "name": "Ahmedabad",
+        "state": "Gujarat",
+        "description": "Visit Gandhi's Sabarmati Ashram on his birth anniversary. Rich heritage city with UNESCO-listed old city, vibrant markets, and delicious Gujarati cuisine.",
+        "highlights": ["Sabarmati Ashram", "Old City heritage", "Kankaria Lake", "Street food"],
+        "idealFor": ["history buffs", "families", "culture enthusiasts"],
+        "budget": "budget",
+        "travelTime": "1.5 hours from major cities"
+      },
+      {
+        "name": "Rajgir & Nalanda",
+        "state": "Bihar",
+        "description": "Ancient Buddhist sites with historical significance. Visit the ruins of Nalanda University and hot springs of Rajgir in pleasant autumn weather.",
+        "highlights": ["Nalanda University ruins", "Vishwa Shanti Stupa", "Hot springs", "Ancient monasteries"],
+        "idealFor": ["history enthusiasts", "spiritual travelers", "educators"],
+        "budget": "budget",
+        "travelTime": "3 hours from Patna"
+      },
+      {
+        "name": "Jodhpur",
+        "state": "Rajasthan",
+        "description": "The Blue City with magnificent Mehrangarh Fort. Perfect autumn weather for exploring royal palaces, colorful markets, and Rajasthani culture.",
+        "highlights": ["Mehrangarh Fort", "Blue City streets", "Umaid Bhawan", "Clock Tower market"],
+        "idealFor": ["photographers", "families", "culture lovers"],
+        "budget": "moderate",
+        "travelTime": "1.5 hours from Delhi by flight"
+      },
+      {
+        "name": "Khajuraho",
+        "state": "Madhya Pradesh",
+        "description": "UNESCO World Heritage temples with exquisite architecture. Pleasant autumn weather perfect for exploring intricate temple sculptures and cultural heritage.",
+        "highlights": ["Temple sculptures", "Light & sound show", "Archaeological museums", "Heritage walks"],
+        "idealFor": ["history buffs", "art lovers", "photographers"],
+        "budget": "moderate",
+        "travelTime": "1.5 hours from Delhi by flight"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-10-22-2026-10-25",
+    "startDate": "2026-10-22",
+    "endDate": "2026-10-25",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "dussehra",
+        "name": "Dussehra (Vijayadashami)",
+        "date": "2026-10-22",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-10-23",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "autumn",
+    "destinations": [
+      {
+        "name": "Mysore",
+        "state": "Karnataka",
+        "description": "Grand Mysore Dasara celebrations with illuminated palace, processions, and cultural programs. One of India's most spectacular festival celebrations.",
+        "highlights": ["Mysore Palace", "Dasara procession", "Chamundi Hills", "Cultural shows"],
+        "idealFor": ["families", "culture enthusiasts", "photographers"],
+        "budget": "moderate",
+        "travelTime": "3 hours from Bangalore"
+      },
+      {
+        "name": "Kullu",
+        "state": "Himachal Pradesh",
+        "description": "Famous for week-long Kullu Dussehra festival with unique traditions. Mountain valley celebrations, colorful processions, and local handicraft fair.",
+        "highlights": ["Dussehra Fair", "Raghunath Temple", "Valley views", "Local handicrafts"],
+        "idealFor": ["adventure seekers", "culture lovers", "families"],
+        "budget": "budget",
+        "travelTime": "12 hours from Delhi"
+      },
+      {
+        "name": "Varanasi",
+        "state": "Uttar Pradesh",
+        "description": "Witness Ramlila performances and Ravan Dahan on the ghats. Spiritual atmosphere intensifies during Dussehra with special ceremonies and celebrations.",
+        "highlights": ["Ramlila", "Ravan Dahan", "Ganga Aarti", "Temple visits"],
+        "idealFor": ["spiritual seekers", "culture enthusiasts", "photographers"],
+        "budget": "budget",
+        "travelTime": "1.5 hours from Delhi by flight"
+      },
+      {
+        "name": "Hampi",
+        "state": "Karnataka",
+        "description": "Ancient ruins and boulder landscapes in pleasant autumn weather. Perfect for exploring UNESCO World Heritage monuments and historical temples.",
+        "highlights": ["Virupaksha Temple", "Stone Chariot", "Boulder climbing", "Sunset points"],
+        "idealFor": ["history buffs", "adventure seekers", "photographers"],
+        "budget": "budget",
+        "travelTime": "6 hours from Bangalore"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-11-07-2026-11-11",
+    "startDate": "2026-11-07",
+    "endDate": "2026-11-11",
+    "totalDays": 5,
+    "holidays": [
+      {
+        "id": "diwali",
+        "name": "Diwali",
+        "date": "2026-11-11",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 2,
+    "leaveStrategy": [
+      {
+        "date": "2026-11-09",
+        "isStrategic": true
+      },
+      {
+        "date": "2026-11-10",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 2.5,
+    "season": "winter",
+    "destinations": [
+      {
+        "name": "Jaipur",
+        "state": "Rajasthan",
+        "description": "The Pink City lights up spectacularly for Diwali. Palace illuminations, festive markets, traditional sweets, and royal celebrations make it magical.",
+        "highlights": ["Illuminated palaces", "Festive markets", "Fireworks", "Traditional sweets"],
+        "idealFor": ["families", "photographers", "culture lovers"],
+        "budget": "moderate",
+        "travelTime": "4-5 hours from Delhi"
+      },
+      {
+        "name": "Varanasi",
+        "state": "Uttar Pradesh",
+        "description": "Dev Deepawali celebrations on the ghats with thousands of diyas. One of the most spiritual and visually stunning Diwali celebrations in India.",
+        "highlights": ["Dev Deepawali", "Ganga Aarti", "Diya lighting", "Spiritual ceremonies"],
+        "idealFor": ["spiritual travelers", "photographers", "culture enthusiasts"],
+        "budget": "budget",
+        "travelTime": "1.5 hours from Delhi by flight"
+      },
+      {
+        "name": "Amritsar",
+        "state": "Punjab",
+        "description": "Golden Temple illuminated for Diwali coinciding with Bandi Chhor Divas. Spectacular celebrations, fireworks, and langar in the holiest Sikh shrine.",
+        "highlights": ["Golden Temple", "Bandi Chhor Divas", "Fireworks", "Langar"],
+        "idealFor": ["spiritual seekers", "families", "photographers"],
+        "budget": "budget",
+        "travelTime": "6 hours from Delhi"
+      },
+      {
+        "name": "Udaipur",
+        "state": "Rajasthan",
+        "description": "City of Lakes transforms into a fairy tale with palace illuminations. Luxurious Diwali celebrations with boat rides, heritage hotels, and royal festivities.",
+        "highlights": ["Lake Palace lights", "Boat rides", "Heritage hotels", "Festive dinners"],
+        "idealFor": ["couples", "luxury travelers", "honeymooners"],
+        "budget": "luxury",
+        "travelTime": "1.5 hours from Delhi/Mumbai by flight"
+      },
+      {
+        "name": "Goa",
+        "state": "Goa",
+        "description": "Unique Diwali tradition with effigy burning of demon Narakasura. Beach celebrations combine with traditional festivities in pleasant November weather.",
+        "highlights": ["Narakasura effigies", "Beach parties", "Traditional sweets", "Water sports"],
+        "idealFor": ["friends", "couples", "families"],
+        "budget": "moderate",
+        "travelTime": "2 hours from Mumbai/Bangalore"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-11-21-2026-11-25",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-25",
+    "totalDays": 5,
+    "holidays": [
+      {
+        "id": "guru-nanak-jayanti",
+        "name": "Guru Nanak Jayanti",
+        "date": "2026-11-25",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 2,
+    "leaveStrategy": [
+      {
+        "date": "2026-11-23",
+        "isStrategic": true
+      },
+      {
+        "date": "2026-11-24",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 2.5,
+    "season": "winter",
+    "destinations": [
+      {
+        "name": "Amritsar",
+        "state": "Punjab",
+        "description": "Golden Temple celebrates Guru Nanak's birthday with grand festivities. Nagar Kirtan processions, special prayers, and community langar create spiritual atmosphere.",
+        "highlights": ["Golden Temple celebrations", "Nagar Kirtan", "Langar", "Jallianwala Bagh"],
+        "idealFor": ["spiritual travelers", "families", "culture enthusiasts"],
+        "budget": "budget",
+        "travelTime": "6 hours from Delhi"
+      },
+      {
+        "name": "Nankana Sahib Trail (Anandpur Sahib)",
+        "state": "Punjab",
+        "description": "Important Sikh pilgrimage sites with grand Guru Nanak Jayanti celebrations. Visit multiple Gurudwaras and experience Sikh hospitality and traditions.",
+        "highlights": ["Anandpur Sahib", "Gurudwara visits", "Sikh history", "Community service"],
+        "idealFor": ["spiritual seekers", "history enthusiasts", "families"],
+        "budget": "budget",
+        "travelTime": "5-6 hours from Delhi"
+      },
+      {
+        "name": "Pushkar",
+        "state": "Rajasthan",
+        "description": "Famous Pushkar Camel Fair coincides with this period. Colorful cultural fair, camel trading, desert camping, and the holy Pushkar Lake.",
+        "highlights": ["Camel Fair", "Desert camping", "Pushkar Lake", "Cultural programs"],
+        "idealFor": ["photographers", "adventure seekers", "culture lovers"],
+        "budget": "moderate",
+        "travelTime": "5-6 hours from Jaipur"
+      },
+      {
+        "name": "Ranthambore",
+        "state": "Rajasthan",
+        "description": "Prime tiger spotting season begins with pleasant weather. Safari adventures in one of India's best wildlife reserves with good tiger sighting probability.",
+        "highlights": ["Tiger safaris", "Wildlife photography", "Ranthambore Fort", "Birdwatching"],
+        "idealFor": ["wildlife enthusiasts", "photographers", "families"],
+        "budget": "luxury",
+        "travelTime": "3-4 hours from Jaipur"
+      },
+      {
+        "name": "Rishikesh",
+        "state": "Uttarakhand",
+        "description": "Spiritual retreat with pleasant November weather. Yoga, meditation, Ganga Aarti, and adventure sports create a perfect mix of spirituality and excitement.",
+        "highlights": ["Yoga retreats", "Ganga Aarti", "River rafting", "Beatles Ashram"],
+        "idealFor": ["wellness seekers", "adventure enthusiasts", "solo travelers"],
+        "budget": "budget",
+        "travelTime": "5-6 hours from Delhi"
+      }
+    ]
+  },
+  {
+    "id": "lw-2026-12-25-2026-12-28",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-28",
+    "totalDays": 4,
+    "holidays": [
+      {
+        "id": "christmas",
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "type": "national"
+      }
+    ],
+    "leaveDaysRequired": 1,
+    "leaveStrategy": [
+      {
+        "date": "2026-12-28",
+        "isStrategic": true
+      }
+    ],
+    "efficiency": 4,
+    "season": "winter",
+    "destinations": [
+      {
+        "name": "Goa",
+        "state": "Goa",
+        "description": "Christmas capital of India with grand celebrations, midnight mass, and beach parties. Churches decorated beautifully with carols, feasting, and festive spirit.",
+        "highlights": ["Midnight mass", "Church decorations", "Beach parties", "Christmas markets"],
+        "idealFor": ["families", "party lovers", "couples"],
+        "budget": "moderate",
+        "travelTime": "2 hours from Mumbai/Bangalore"
+      },
+      {
+        "name": "Shillong",
+        "state": "Meghalaya",
+        "description": "Scotland of the East celebrates Christmas with European charm. Carol singing, decorated churches, festive markets, and cool winter weather.",
+        "highlights": ["Ward's Lake", "Cathedral decorations", "Police Bazaar", "Live music"],
+        "idealFor": ["families", "music lovers", "nature enthusiasts"],
+        "budget": "moderate",
+        "travelTime": "2.5 hours from Guwahati"
+      },
+      {
+        "name": "Pondicherry",
+        "state": "Puducherry",
+        "description": "French colonial town with beautiful Christmas celebrations. Basilica of Sacred Heart illuminated, French Quarter decorated, and seaside festivities.",
+        "highlights": ["Basilica mass", "French Quarter", "Beach promenade", "Cafes"],
+        "idealFor": ["couples", "solo travelers", "photographers"],
+        "budget": "budget",
+        "travelTime": "3 hours from Chennai"
+      },
+      {
+        "name": "Mumbai",
+        "state": "Maharashtra",
+        "description": "Cosmopolitan Christmas with grand celebrations in churches, hotels, and streets. Bandra's Christmas decorations, midnight mass at Mount Mary, and festive markets.",
+        "highlights": ["Mount Mary Church", "Bandra decorations", "Marine Drive", "Shopping"],
+        "idealFor": ["families", "shopaholics", "foodies"],
+        "budget": "moderate",
+        "travelTime": "Local or 2 hours from nearby cities"
+      },
+      {
+        "name": "Auli",
+        "state": "Uttarakhand",
+        "description": "White Christmas in the Himalayas with skiing opportunities. Snow-covered slopes, winter sports, and breathtaking mountain views create a magical experience.",
+        "highlights": ["Skiing", "Snow activities", "Cable car rides", "Mountain views"],
+        "idealFor": ["adventure seekers", "families", "photographers"],
+        "budget": "luxury",
+        "travelTime": "10-12 hours from Dehradun"
+      }
+    ]
+  }
+]
